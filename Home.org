@@ -1,0 +1,71 @@
+====== 전자정부 모바일 디바이스 API 개발을 위한 Gatting Started ( 지원 Platform : Android ) ======
+
+===== 개요 =====
+본 가이드는 전자정부 표준 프레임워크에서 제공하는 모바일 디바이스 API 실행환경, 개발환경, 가이드프로그램의 적용 및 실습을 위한 기본 환경 구축 내용이다. 
+빠른 시간 내에 전자정부 디바이스 API 활용 하이브리드 앱 개발을 위한 기본 기능을 활용하기 위해 3단계 따라하기 방식으로 진행된다.
+
+  - 개발환경 설치 : 실습을 위한 개발환경을 구축한다.
+  - 프로젝트 실행 : 제공한 샘플 프로젝트를 이용하여 앱 어플리케이션을 생성하고 웹 어플리케이션을 통해 실행해 본다.
+  - 자세히 들여보기 : 생성/실행한 프로젝트의 내부 소스코드를 학습하여 전자정부 표준 프레임워크 기반의 웹 어플리케이션과 전자정부 디바이스API 프레임워크 기반의 앱 어플리케이션 구현 원리를 이해한다.
+
+전자정부 표준 프레임워크 기반의 웹 어플리케이션과 전자정부 디바이스API 프레임워크 기반의 앱 어플리케이션 개발 및 실행을 위한 구현도구의 환경정보는 다음과 같다
+
+
+|OS|Windows 2000, xp, vista, seven| |
+|JDK|Java SE SDK 5.0 이상| |
+|SDK|Android SDK Revision 18 이상 |적용빌드번호 : GINGERBREAD EL21|
+|SDK-API|Android 2.2 이상 |API 8|
+|IDE|Eclipse 3.6.2(Helios)| 구현도구에 포함 |
+|Cordova|2.9.0|Phonegap|
+|Plug-In|ADT| |
+
+===== Step 1. 설치 =====
+
+==== 다운로드 ====
+
+  - IDE : [[http://www.eclipse.org/downloads/|Eclipse Classic Download]]
+  - Android SDK Manager : [[http://developer.android.com/sdk/index.html|Android SDK Manager Download]]
+  - ADT Plugin : [[http://developer.android.com/tools/sdk/eclipse-adt.html#installing|ADT Plugin Download ]]
+  - Cordova (Phonegap) : [[http://phonegap.com/download|Cordova Download]]
+
+==== 개발환경 설치 ====
+  - 인터넷 웹브라우저를 통해 eGovFrame 홈페이지(http://www.egovframe.go.kr/, http://www.egovframe.org/, http://www.egovframe.kr/)에 접속하여 **로그인**하고 사이트 상위메뉴를 통해 “다운로드>개발환경"으로 이동 후 개발환경을 다운로드 받는다. \\ \\  {{:egovframework:dev2:개발환경다운로드.jpg|}} \\ \\
+
+==== SDK 설치 ====
+Android SDK는 SDK Manager를 설치 후, SDK를 설치하게 된다. \\
+자세한 사항은 아래의 설치방법을 참고하도록 한다.
+
+=== 설치방법 ===
+  * [[http://developer.android.com/sdk/installing/index.html|SDK Guide]]
+  * [[egovframework:hyb2.7:init:add:sdk|빠른설치 가이드]]
+
+=== 유의사항 ===
+  * SDK 경로는 **한글이나 공백**이 들어가서는 안된다.
+  * API는 필요한 버전을 설치하도록 하며, 전자정부 디바이스API 개발에서는 Android 2.2 이상을 지원하고 있다.
+
+==== ADT 설치 ====
+**A**ndroid **D**evelopment **T**oolkit(이하 ADT)는 Eclipse IDE에서 Android 개발을 도와주기 위한 플러그인 이다.
+자세한 사항은 아래의 설치방법을 참고하도록 한다.
+
+=== 설치방법 ===
+  * [[http://developer.android.com/tools/sdk/eclipse-adt.html|ADT Plugin]]
+  * [[egovframework:hyb2.7:init:add:adt|빠른설치 가이드]]
+
+==== Android Configurator for M2E 플러그인 설치 ====
+
+  * ADT와 M2Eclipse Maven 플러그인 연결을 위한 플러그인이다.
+  * ** Maven 업데이트를 완료한 후에 플러그인 설치를 하여야한다.**
+  * [[egovframework:hyb2.7:hdev:m2e_android_connector|Android Configurator for M2E 설치]]
+
+==== Cordova 설치 ====
+전자정부 디바이스API에서 참조하고 있는 Cordova(Phonegap)을 설치한다.
+자세한 사항은 아래의 설치방법을 참고하도록 한다.
+
+=== 설치방법 ===
+  * [[http://docs.phonegap.com/en/2.9.0/guide_getting-started_android_index.md.html#Getting%20Started%20with%20Android|Cordova Getting Started]]
+  * [[egovframework:hyb2.7:init:add:cordova|빠른설치 가이드]]
+
+
+
+
+
